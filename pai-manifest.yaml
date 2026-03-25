@@ -1,0 +1,28 @@
+# pai-manifest.yaml — PAI capability declaration
+name: PaiContributor
+version: 1.0.0
+type: agent
+tier: community
+
+author:
+  name: mellanon
+  github: mellanon
+
+provides: {}
+
+depends_on:
+  tools:
+    - name: bun
+      version: ">=1.0.0"
+
+capabilities:
+  filesystem:
+    read:
+      - "~/.claude/PAI/"
+      - "~/Developer/pai-pkg/"
+      - "~/Developer/pai-collab/"
+    write: []
+  network: []
+  bash:
+    allowed: false
+  secrets: []
